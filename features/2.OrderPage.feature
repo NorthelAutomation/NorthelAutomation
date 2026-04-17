@@ -32,7 +32,7 @@ Feature: home Page Functionality
     And User cilcks on Book Icon
     Then validate left navigation bar is not displayed on home page
 
-  @Reg1
+  @Reg
   Scenario:TC_04 validate left navigation bar on home page
     Given User navigates to login page
     When User enters username "testaccount.gamma@northell.com"

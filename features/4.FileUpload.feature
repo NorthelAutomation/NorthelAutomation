@@ -371,7 +371,7 @@ Feature: Uploading a file in the home page
       | file                                | option         |
       | CardAndPoster_Optimised_RFP_complete| Rate card      |
 
-@Reg1
+@Reg
 Scenario Outline: TC_24 Upload new data source option for Supplier quote and Submit Quotes
     Given User navigates to login page
     When User enters username "testaccount.gamma@northell.com"
@@ -409,6 +409,7 @@ Scenario Outline: TC_24 Upload new data source option for Supplier quote and Sub
       | file                                | option         | submit            |
       | CardAndPoster_Optimised_RFP_complete| Supplier quote | Submit Quotes     |
 
+@Reg
 Scenario Outline: TC_25 Upload new data source option for Rate card and Submit Rate Cards
     Given User navigates to login page
     When User enters username "testaccount.gamma@northell.com"
@@ -439,7 +440,7 @@ Scenario Outline: TC_25 Upload new data source option for Rate card and Submit R
     Then User Validate the Data Extraction In Progress is displayed in mapping page
     Then User Validate the MappingCompleted contains Text "Complete"
     When User clicks "<submit>" button
-   # Then User deletes the uploaded file in the home page and validates the confirmation dialog is displayed before removing the file from the left navigation list in home page
+    Then User deletes the uploaded file in the home page and validates the confirmation dialog is displayed before removing the file from the left navigation list in home page
     
 
      Examples:

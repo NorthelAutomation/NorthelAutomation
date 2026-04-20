@@ -2,7 +2,8 @@
 Feature: User Login Functionality
   As a user
   I want to login to the application
-  So that I can access my account
+  So that I can access my account(Test_Commit)
+
 
   @Reg 
   Scenario:TC_01 Successful login with valid credentials
